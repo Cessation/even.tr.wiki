@@ -4,7 +4,7 @@
 - [ ] get profile image from fb
 - [ ] infinte scrolling
 - [ ] auto-layout once design details are finalized
-- [ ] details: placeholder text
+- [ ] Add placeholder text for fields input fields across app
 - [ ] Add functionalities to edit event details 
 - [ ] Add functionalities to RSVP to events 
 
