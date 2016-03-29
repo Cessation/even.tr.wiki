@@ -5,5 +5,7 @@
 - [ ] infinte scrolling
 - [ ] auto-layout once design details are finalized
 - [ ] details: placeholder text
+- [ ] Add functionalities to edit event details 
+- [ ] Add functionalities to RSVP to events 
 
 ##### After this we can implement the cool features! 
