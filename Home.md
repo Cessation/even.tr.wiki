@@ -7,5 +7,7 @@
 - [ ] Add placeholder text for input fields across app
 - [ ] Add functionalities to edit event details 
 - [ ] Add functionalities to RSVP to events 
+- [ ] Location - UI and code
+- [ ] Event id
 
 ##### After this we can implement the cool features! 
