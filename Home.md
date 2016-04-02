@@ -13,4 +13,5 @@
 - [X] get profile image from fb
 - [X] Add placeholder text for input fields across app
 - [X] Event id
+
 ##### After this we can implement the cool features! 
